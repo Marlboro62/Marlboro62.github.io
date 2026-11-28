@@ -2,7 +2,7 @@
 
 **[▶ Ouvrir la vitrine](https://marlboro62.github.io/)**
 
-Toutes mes cartes Lovelace pour Home Assistant réunies dans un seul tableau de bord, par onglets (Énergie, Maison, Serveurs et réseau, Météo et espace, Véhicules, Famille et santé, Imprimantes), **avec des données fictives** : rien n'est relié à une vraie maison.
+Toutes mes cartes Lovelace pour Home Assistant réunies dans un seul tableau de bord, par onglets (Énergie, Maison, Serveurs et réseau, Météo et espace, Véhicules, Famille et santé, Imprimantes, Actualités et alertes), **avec des données fictives** : rien n'est relié à une vraie maison.
 
 ## Comment ça marche
 

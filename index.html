@@ -96,6 +96,10 @@
       G("linky-appareils-card", "Carte Linky Appareils", "Coût de chaque circuit et de chaque appareil."),
       G("linky-solaire-card", "Carte Linky Solaire", "Production, autoconsommation, import et export, jour par jour."),
       G("Option-EJP", "Carte Option EJP", "Jours EJP du Tarif Bleu, Pointe Mobile, jours restants."),
+      G("ZLinky-Card", "Carte ZLinky", "Consommation Linky en direct avec un LiXee ZLinky."),
+      G("gazpar-card", "Carte Gazpar", "Consommation de gaz en direct : Gazpar, LiXee ZiPulses, compteur d'impulsions."),
+      G("eau-card", "Carte Eau", "Consommation d'eau en direct, débit, fuite et coût au m³."),
+      G("petrole-card", "Pétrole", "Pétrole du poêle : un bip NFC par bidon, durée moyenne, fin estimée, coût."),
     ] },
     { id: "maison", label: "🏠 Maison", groups: [
       G("maison-ha-cards", "Cartes Maison HA", "Un tableau de bord maison complet, sans button-card.", {
@@ -103,6 +107,9 @@
         keep: { "maison-mode-card": 2 }, skip: ["maison-voiture-card", "maison-torque-card", "maison-batteries-card", "maison-telephones-card"] }),
       G("electromenager", "Cartes Électroménager", "L'aspirateur robot en détail, avec la carte du logement."),
       G("nvr-card", "NVR Card", "Enregistreur vidéo : direct, frise 24 h, détections."),
+      G("lumieres-card", "Carte Lumières", "Lumières par pièce : luminosité, blanc, couleurs, scènes, tout éteindre."),
+      G("prises-card", "Carte Prises", "Prises par pièce : puissance, énergie, tension et courant."),
+      G("ha-qualite-eau", "Qualité de l'eau", "Derniers résultats du contrôle sanitaire de l'eau du robinet (Orobnat / ARS)."),
     ] },
     { id: "serveurs", label: "🖥️ Serveurs et réseau", groups: [
       G("serveur-ha-card", "Cartes Serveur HA", "Serveur, mises à jour, NAS, Proxmox, DNS, Linux, OpenMediaVault, ASUS, Freebox, réseau, Zigbee, WireGuard, Glances, multimédia, GitHub.", {
@@ -112,12 +119,14 @@
     ] },
     { id: "meteo", label: "🌦️ Météo et espace", groups: [
       G("meteo-card", "Cartes Météo", "Météo, vigilance, soleil et lune, séismes, feux, crues, EcoWatt, éclairs, pollens, bolides, marine, plage, montagne."),
+      G("ha-meteo-anime-card", "Carte Météo Animée", "La météo en direct sur un ciel animé : pluie, neige, orage, brouillard."),
       G("ISS", "Cartes ISS et espace", "Position de l'ISS, passages, transits, prochain lancement, réunis dans « Opérations spatiales ».", { wide: ["iss-space-dashboard-card"], only: ["iss-space-dashboard-card"] }),
     ] },
     { id: "vehicules", label: "🚗 Véhicules", groups: [
       G("voitures-electriques-hybrides-rechargeables", "Cartes Voitures", "Voitures électriques et hybrides, thermiques avec Torque, batteries 12 V.", {
         steps: [["dark", "v2", "large", "electrique"], ["thermique"], ["batteries"]] }),
       G("prix-carburant-card", "Carte Prix Carburant", "Prix et comparatif de vos stations-service."),
+      G("budget-carburant", "Budget carburant", "Pleins par voiture avec un tag NFC : consommation, litres, budget par jour, mois et année."),
     ] },
     { id: "famille", label: "👪 Famille et santé", groups: [
       G("tracker", "Carte Présence et téléphone", "Où est chacun, et l'état de son téléphone.", { keep: { "tracker-card": 3 } }),
@@ -126,6 +135,11 @@
     ] },
     { id: "imprimantes", label: "🖨️ Imprimantes", groups: [
       G("printers", "Cartes Imprimantes 3D et bureau", "Imprimantes 3D et de bureau.", { steps: [["dark", "v2", "large", "both"]] }),
+    ] },
+    { id: "actualites", label: "📰 Actualités et alertes", groups: [
+      G("news-fr-card", "Actualités France", "Titres et résumés des médias français (intégration et carte)."),
+      G("news-ca-card", "Actualités Canada", "Titres des médias canadiens et Alerte AMBER (intégration et carte)."),
+      G("ha-child-alert", "Alerte Enlèvement", "Alerte Enlèvement / AMBER Alert, au choix du pays (intégration et carte)."),
     ] },
   ];
 
