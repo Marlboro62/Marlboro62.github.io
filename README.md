@@ -20,4 +20,4 @@ Aucun support sur les forums : questions, idées et bugs se font dans les **issu
 
 ## Licence
 
-MIT
+Conditions d'utilisation décrites dans [LICENSE](LICENSE) (le README indiquait MIT avant le 12/12/2026).
